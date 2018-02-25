@@ -10,7 +10,9 @@ $ gpg --gen-key
 - `RSA and RSA (default)`
 - Key Size: 2048bits
 - `key does not expire`
-- Name: `HeteroDB Software Distribution Center`
+- Name: `HeteroDB SWDC`
+- Mail: `<community@heterodb.com>`
+- Comment: `HeteroDB Software Distribution Center`
 - Pass: 適当に決める
 
 しばらく時間がかかる
@@ -33,8 +35,9 @@ $ vi ~/rpmsign.sh
 ## `~/.rpmmacros` 設定ファイル
 
 `%_gpg_name` パラメータを指定
+さきほど`gpg --gen-key`で指定した `Name` を教えてやる。
 
 ```
-%_gpg_name HeteroDB SWDC <community@heterodb.com>
+%_gpg_name HeteroDB SWDC
 ```
 
