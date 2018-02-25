@@ -30,3 +30,11 @@ $ vi ~/rpmsign.sh
 
 `PASS="XXXXXXXXXX"`の部分をパスフレーズに変更
 
+## `~/.rpmmacros` 設定ファイル
+
+`%_gpg_name` パラメータを指定
+
+```
+%_gpg_name HeteroDB SWDC <community@heterodb.com>
+```
+
